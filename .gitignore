@@ -1,0 +1,17 @@
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+frontend/public/*.flac
+output/
+qileme-inbox/
+agent-tools/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.egg-info/
+.vite/
+
+samples/*.mp3
+samples/*.wav
+!samples/.gitkeep

@@ -1,0 +1,13 @@
+这些文件在 Origin 仓库 tip fa30f587ecf832010a3122bf06fc61baac864c54 中存在，
+因体积或二进制分页限制未写入本目录。可用 Cursor Origin 按 blob SHA 读取：
+
+frontend/package-lock.json   sha 594001b00c4aaeda20c6a72cb335a5680c0a27e9  75103 bytes
+frontend/public/favicon.svg  sha f9ac2d612ab737f6ab5abd61d2f1947232c4586b    373 bytes
+frontend/public/icons.svg    sha e9522193d9f796a9748e9ad8c952a5df73c87db9   5031 bytes
+frontend/src/assets/hero.png sha 02251f4b956c55af2d76fd0788124d7eee2b45eb  13057 bytes
+frontend/src/assets/vite.svg sha 5101b674df391399da71c767aa5c976426c9dc7a   8709 bytes
+samples/drift_kick.wav       sha 885b9b323a4ef3485a902be298fe45cf6d284767 705644 bytes
+
+没有 package-lock 时，可在 frontend/ 执行 npm i 根据 package.json 重新生成。
+缺少 hero.png / svg 只影响页面图标与封面，不阻碍后端锁拍。
+drift_kick.wav 是仓库内合成测试夹具（非版权曲）。
